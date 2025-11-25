@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blue Farm — Upskill. Certify. Get Hired.</title>
+  <meta name="description" content="Mobile training & certification for blue-collar workers. Short courses, verified certificates, job matching.">
+  <style>
+    :root{--accent:#1e90ff;--dark:#07213a;--muted:#6b7280;font-family:Inter,system-ui,Segoe UI,Arial}
+    *{box-sizing:border-box}body{margin:0;font-family:var(--font,Inter,Arial);color:#0b2440;background:#f7fbff}
+    .container{max-width:1000px;margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#4fd1c5);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:8px 0 0;font-size:28px}
+    p.lead{color:var(--muted);margin:8px 0 20px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center}
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+    .cta{display:flex;gap:12px;margin-top:12px}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn.secondary{background:transparent;border:1px solid #d0e8ff;color:var(--dark)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+    .feature{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fcfdff);border:1px solid #eef6ff}
+    .list{margin:18px 0;padding-left:18px}
+    footer{margin-top:28px;padding:18px 12px;border-top:1px solid #e6f0fb;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    @media(max-width:880px){.hero{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.features{grid-template-columns:1fr}.container{padding:12px}}
+    .socials{display:flex;gap:8px}
+    .small{font-size:13px;color:var(--muted)}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    .input{padding:10px;border-radius:8px;border:1px solid #e6f0fb}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">BF</div>
+        <div>
+          <div style="font-weight:700">Blue Farm</div>
+          <div class="small">Upskill. Certify. Get Hired.</div>
+        </div>
+      </div>
+      <nav class="small socials">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div>
+        <div class="card">
+          <h1>Learn practical skills. Earn trusted certificates. Land better jobs.</h1>
+          <p class="lead">Blue Farm offers mobile-first vocational training for blue-collar workers in manufacturing, logistics and maintenance. Short courses, AI assessments, verified certificates, and direct job matching.</p>
+          <div class="cta">
+            <a class="btn" href="#signup">Get the app</a>
+            <a class="btn secondary" href="#employers">Hire trained workers</a>
+          </div>
+
+          <div class="features">
+            <div class="feature"><strong>Short courses</strong><div class="small">Bite-sized lessons for fast learning</div></div>
+            <div class="feature"><strong>AI assessments</strong><div class="small">Personalized skill checks</div></div>
+            <div class="feature"><strong>Verified certificates</strong><div class="small">Employer-ready credentials</div></div>
+          </div>
+
+          <h3 style="margin-top:16px">How it works</h3>
+          <ol class="list">
+            <li>Download the app and create a profile.</li>
+            <li>Complete short skill modules and assessments.</li>
+            <li>Earn a verified certificate and get matched with jobs.</li>
+          </ol>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 id="signup">Get started</h3>
+          <p class="small">Enter mobile number and we’ll send a download link.</p>
+          <form action="mailto:hello@bluefarm.example?subject=App%20Link" method="post" enctype="text/plain">
+            <input class="input" type="text" name="name" placeholder="Your name" required>
+            <input class="input" type="tel" name="phone" placeholder="Mobile number" required>
+            <button class="btn" style="width:100%;margin-top:8px">Send link</button>
+          </form>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid #eef6ff">
+          <h4>Employers</h4>
+          <p class="small">Request access to our talent pool and certified worker profiles.</p>
+          <a class="btn secondary" href="#employers">Request demo</a>
+
+          <div style="margin-top:12px" class="small">
+            <strong>Contact</strong>
+            <div>hello@bluefarm.example</div>
+            <div>+91 90000 00000</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h4>Why Blue Farm?</h4>
+          <ul class="small">
+            <li>Practical, job-focused content</li>
+            <li>Low-data mobile experience</li>
+            <li>Employer partnerships for placements</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <section style="margin-top:18px" class="card">
+      <h3 id="employers">For employers</h3>
+      <p class="small">Hire pre-assessed talent, filter by skills and certifications, and reduce onboarding time. Contact us for bulk training and white-label programs.</p>
+      <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+        <div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">Job matching</div>
+        <div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">Bulk upskilling</div>
+        <div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">API access</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© Blue Farm — Upskill. Certify. Get Hired.</div>
+      <div class="small">Built for mobile-first learners • Contact: hello@bluefarm.example</div>
+    </footer>
+  </div>
+</body>
+</html>
