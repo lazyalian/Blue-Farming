@@ -1,0 +1,61 @@
+<!doctype html>
+<a class="btn secondary" href="#employers">Hire trained workers</a>
+</div>
+<div class="features">
+<div class="feature"><strong>Short courses</strong><div class="small">Bite-sized lessons for fast learning</div></div>
+<div class="feature"><strong>AI assessments</strong><div class="small">Personalized skill checks</div></div>
+<div class="feature"><strong>Verified certificates</strong><div class="small">Employer-ready credentials</div></div>
+</div>
+<h3 style="margin-top:16px">How it works</h3>
+<ol class="list">
+<li>Download the app and create a profile.</li>
+<li>Complete short skill modules and assessments.</li>
+<li>Earn a verified certificate and get matched with jobs.</li>
+</ol>
+</div>
+</div>
+<aside>
+<div class="card">
+<h3 id="signup">Get started</h3>
+<p class="small">Enter mobile number and we’ll send a download link.</p>
+<form action="mailto:hello@bluefarm.example?subject=App%20Link" method="post" enctype="text/plain">
+<input class="input" type="text" name="name" placeholder="Your name" required>
+<input class="input" type="tel" name="phone" placeholder="Mobile number" required>
+<button class="btn" style="width:100%;margin-top:8px">Send link</button>
+</form>
+<hr style="margin:14px 0;border:none;border-top:1px solid #eef6ff">
+<h4>Employers</h4>
+<p class="small">Request access to our talent pool and certified worker profiles.</p>
+<a class="btn secondary" href="#employers">Request demo</a>
+<div style="margin-top:12px" class="small">
+<strong>Contact</strong>
+<div>hello@bluefarm.example</div>
+<div>+91 90000 00000</div>
+</div>
+</div>
+<div style="margin-top:12px" class="card">
+<h4>Why Blue Farm?</h4>
+<ul class="small">
+<li>Practical, job-focused content</li>
+<li>Low-data mobile experience</li>
+<li>Employer partnerships for placements</li>
+</ul>
+</div>
+</aside>
+</main>
+<section style="margin-top:18px" class="card">
+<h3 id="employers">For employers</h3>
+<p class="small">Hire pre-assessed talent, filter by skills and certifications, and reduce onboarding time. Contact us for bulk training and white-label programs.</p>
+<div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+<div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">Job matching</div>
+<div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">Bulk upskilling</div>
+<div class="small" style="padding:8px;background:#f0fbff;border-radius:8px">API access</div>
+</div>
+</section>
+<footer>
+<div class="small">© Blue Farm — Upskill. Certify. Get Hired.</div>
+<div class="small">Built for mobile-first learners • Contact: hello@bluefarm.example</div>
+</footer>
+</div>
+</body>
+</html>
